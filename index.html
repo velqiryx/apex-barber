@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX STUDIO — Private Grooming & Barbershop | Prague</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-grid"></div>
+    <div class="cursor-glow" id="cursor-glow"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <div class="container">
+        <header class="navbar">
+            <div class="logo">APEX<span>.</span></div>
+            <div class="nav-right">
+                <span class="badge-live">● Accepting Bookings • Prague 2</span>
+                <a href="#booking" class="nav-btn">Book Session</a>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-tag">PRIVATE BARBERSHOP & GROOMING</div>
+            <h1>Sharp Cuts. Zero Rush.<br><span>Tailored Style in Prague.</span></h1>
+            <p class="hero-sub">Individual appointments in a private studio. Precision fades, beard sculpting, and hot towel rituals — no crowded waiting rooms.</p>
+            
+            <div class="hero-actions">
+                <div class="hero-actions">
+    <a href="#services" class="primary-btn">Select Service ↓</a>
+    <a href="https://www.google.com/maps/search/+Vinohrady+Czechia/?entry=wc&hl=cs" target="_blank" class="secondary-btn">📍 Open in Google Maps</a>
+</div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-num">480+</span>
+                    <span class="stat-label">Regular Clients</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">4.9 ★</span>
+                    <span class="stat-label">Google Rating</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">45 min</span>
+                    <span class="stat-label">1-on-1 Session</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <div class="section-head">
+                <h2>Select Your Service</h2>
+                <p>Click on any package below to prepare your instant booking</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card active" data-service="Signature Haircut" data-price="650 Kč">
+                    <div class="service-top">
+                        <h3>Signature Haircut</h3>
+                        <span class="price">650 Kč</span>
+                    </div>
+                    <p>Consultation, precision scissor & clipper cut, hair wash, and matte styling.</p>
+                    <ul>
+                        <li>✓ 45 minutes session</li>
+                        <li>✓ Espresso or whiskey included</li>
+                    </ul>
+                </div>
+
+                <div class="service-card popular" data-service="Full Royal Combo" data-price="950 Kč">
+                    <div class="popular-tag">MOST POPULAR</div>
+                    <div class="service-top">
+                        <h3>Full Royal Combo</h3>
+                        <span class="price">950 Kč</span>
+                    </div>
+                    <p>Complete haircut + beard sculpting with straight razor and hot towel compress.</p>
+                    <ul>
+                        <li>✓ 75 minutes VIP session</li>
+                        <li>✓ Black mask & facial massage</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-service="Beard & Razor Trim" data-price="450 Kč">
+                    <div class="service-top">
+                        <h3>Beard & Razor Trim</h3>
+                        <span class="price">450 Kč</span>
+                    </div>
+                    <p>Sharp beard line-up, hot towel steam, essential oils, and straight razor finish.</p>
+                    <ul>
+                        <li>✓ 30 minutes session</li>
+                        <li>✓ Premium beard oil care</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="booking-box">
+            <div class="booking-info">
+                <span class="booking-label">INSTANT RESERVATION</span>
+                <h3>Selected: <span id="selected-name">Signature Haircut (650 Kč)</span></h3>
+                <p>Choose your preferred time slot and confirm in one click via Telegram:</p>
+                
+                <div class="time-slots">
+                    <button class="slot active" data-time="Today, 18:00">Today, 18:00</button>
+                    <button class="slot" data-time="Tomorrow, 12:30">Tomorrow, 12:30</button>
+                    <button class="slot" data-time="Tomorrow, 16:00">Tomorrow, 16:00</button>
+                    <button class="slot" data-time="Weekend">Weekend</button>
+                </div>
+            </div>
+
+            <div class="booking-action">
+                <a id="tg-book-btn" href="https://t.me" target="_blank" class="primary-btn full-btn">
+                    Confirm via Telegram →
+                </a>
+                <span class="booking-note">No prepayment required • Free cancellation 2h prior</span>
+            </div>
+        </section>
+
+        <footer id="location" class="footer">
+    <div>
+        <div class="logo">APEX<span>.</span></div>
+        <p>
+            <a href="https://www.google.com/maps/search/+Vinohrady+Czechia/?entry=wc&hl=cs" target="_blank" class="map-link">
+                📍 Vinohradská 42, Praha 2 (Open Map ↗)
+            </a> • Open Daily 10:00 – 21:00
+        </p>
+    </div>
+    <div class="footer-links">
+        <a href="https://t.me" target="_blank">Telegram</a>
+        <a href="#services">Services</a>
+        <span>Demo concept by velqiryx</span>
+    </div>
+</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
